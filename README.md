@@ -1,5 +1,5 @@
 
-**(Would-be) a Developer,Builder**  
+**(Would-be) a developer**  
 
 ## Resume
 📝[Resume| CV](https://drive.google.com/file/d/1rQx7PFp7C7VMoOh3DbTOiPPXhH2tabQL/view?usp=sharing)
@@ -12,8 +12,12 @@ Build something (tools.. web.. etc..)
 ## Interested in 
 Build Agent Orchestration Pipeline <br/>
 Information, Cyber, AI Security <br>
-Taking photo of landscape, building, object 📸 <br>
-If you have some interest? <br> You can enjoy at -> https://gallery-wine-psi.vercel.app/
+Taking photo of landscape, building, object 📸 -> https://gallery-wine-psi.vercel.app/
+
+
+## Open Source Contributions
+- [Orca #52903](https://github.com/stablyai/orca/pull/52903): Fixed missing SSH sign-in prompt
+
 
 
 ## Experienced

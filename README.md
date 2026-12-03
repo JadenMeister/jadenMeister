@@ -1,8 +1,6 @@
 
 **(Would-be) a developer**  
 
-## Resume
-📝[Resume| CV](https://drive.google.com/file/d/1rQx7PFp7C7VMoOh3DbTOiPPXhH2tabQL/view?usp=sharing)
 
 
 ## Work for 

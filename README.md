@@ -15,6 +15,8 @@ Taking photo of landscape, building, object 📸 -> https://gallery-wine-psi.ver
 
 ## Open Source Contributions
 - [Orca #52903](https://github.com/stablyai/orca/pull/52903): Fixed missing SSH sign-in prompt
+- [Orca v1.4.285](https://github.com/stablyai/orca/releases/tag/v1.4.285): First contribution shipped in this release
+
 
 
 

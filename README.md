@@ -10,7 +10,13 @@ Build something (tools.. web.. etc..)
 ## Interested in 
 Build Agent Orchestration Pipeline <br/>
 Information, Cyber, AI Security <br>
+Computer Vision Technologies <br>
 Taking photo of landscape, building, object 📸 -> https://gallery-wine-psi.vercel.app/
+
+
+
+
+
 
 
 ## Open Source Contributions
